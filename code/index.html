@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="GlowQueen - Spa de belleza profesional. Tratamientos faciales y cuidado de la piel con tecnología avanzada.">
+  <title>GlowQueen - Spa de Belleza</title>
+
+  <!-- Google Fonts - Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+
+  <!-- Estilos CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- =====================================================
+         HEADER - Barra de navegación principal
+         ===================================================== -->
+  <header class="header">
+    <div class="header__container">
+
+      <!-- Logo del sitio -->
+      <a href="#" class="header__logo">
+        <img src="img/GlowQueen_Logo.svg" alt="GlowQueen Logo">
+      </a>
+
+      <!-- Navegación principal -->
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li class="header__nav-item">
+            <a href="#" class="header__nav-link">Home</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="#" class="header__nav-link">About</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="#" class="header__nav-link">Services</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="#" class="header__nav-link">Facilities</a>
+          </li>
+          <li class="header__nav-item header__nav-item--dropdown">
+            <a href="#" class="header__nav-link">More</a>
+            <!-- Icono de flecha dropdown -->
+            <svg class="header__dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none"
+              xmlns="http://www.w3.org/2000/svg">
+              <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Acciones del header (búsqueda, carrito, login) -->
+      <div class="header__actions">
+        <!-- Botón de búsqueda -->
+        <button class="header__action-btn" aria-label="Buscar">
+          <img src="img/icono_lupa.svg" alt="Buscar">
+        </button>
+
+        <!-- Botón del carrito -->
+        <button class="header__action-btn" aria-label="Carrito de compras">
+          <img src="img/ShoppingBag_icon.svg" alt="Carrito">
+        </button>
+
+        <!-- Enlace de Sign In -->
+        <a href="#" class="header__signin">Sign In</a>
+
+        <!-- Botón de Sign Up -->
+        <a href="#" class="header__signup-btn">Sign Up</a>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- =====================================================
+         HERO - Sección principal con imagen y contenido
+         ===================================================== -->
+  <main>
+    <section class="hero">
+      <div class="hero__container">
+
+        <!-- Contenido izquierdo del hero -->
+        <div class="hero__content">
+
+          <!-- Título principal -->
+          <h1 class="hero__title">
+            Bring back the beauty<br>
+            and glow of your skin
+          </h1>
+
+          <!-- Descripción -->
+          <p class="hero__description">
+            We provide you various treatments from head to toe using the
+            best product, advanced technology, and affordable price
+          </p>
+
+          <!-- Botones de acción -->
+          <div class="hero__buttons">
+            <!-- Botón principal -->
+            <a href="#" class="hero__btn hero__btn--primary">Book Now</a>
+
+            <!-- Botón secundario con icono de play -->
+            <a href="#" class="hero__btn hero__btn--secondary">
+              <span class="hero__play-icon">
+                <img src="img/icon_play.svg" alt="Play video">
+              </span>
+              <span>Watch Video</span>
+            </a>
+          </div>
+
+          <!-- Estadísticas -->
+          <div class="hero__stats">
+            <!-- Estadística 1: Tratamientos especiales -->
+            <div class="hero__stat">
+              <div class="hero__stat-icon">
+                <img src="img/icono_cara_señora_72x72.svg" alt="Tratamientos especiales">
+              </div>
+              <span class="hero__stat-number">15+</span>
+              <span class="hero__stat-label">Special<br>Treatment</span>
+            </div>
+
+            <!-- Estadística 2: Terapeutas profesionales -->
+            <div class="hero__stat">
+              <div class="hero__stat-icon">
+                <img src="img/icono_flor_72x72.svg" alt="Terapeutas profesionales">
+              </div>
+              <span class="hero__stat-number">25+</span>
+              <span class="hero__stat-label">Professional<br>Therapist</span>
+            </div>
+
+            <!-- Estadística 3: Fórmula herbal -->
+            <div class="hero__stat">
+              <div class="hero__stat-icon">
+                <img src="img/icono_taza_72x72.svg" alt="Fórmula herbal">
+              </div>
+              <span class="hero__stat-number">100%</span>
+              <span class="hero__stat-label">Herbal<br>Cream Formula</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Contenido derecho del hero - Imagen y testimonios -->
+        <div class="hero__visual">
+
+          <!-- Fondo decorativo cyan -->
+          <div class="hero__visual-background"></div>
+
+          <!-- Imagen principal de la modelo -->
+          <img src="img/beauty-woman-skin-care-beautiful-female-hand-touch.png" alt="Mujer con piel radiante"
+            class="hero__image">
+
+          <!-- Testimonios flotantes -->
+          <div class="hero__testimonials">
+
+            <!-- Testimonio 1 -->
+            <article class="testimonial testimonial--top">
+              <span class="testimonial__quote">"</span>
+              <p class="testimonial__text">
+                I have a regular schedule to take treatment from GlowQueen, they gave me the best service and treatment
+                ever to maintain the beauty and health of my skin
+              </p>
+              <cite class="testimonial__author">Sophia Princeton</cite>
+            </article>
+
+            <!-- Testimonio 2 -->
+            <article class="testimonial testimonial--bottom">
+              <span class="testimonial__quote">"</span>
+              <p class="testimonial__text">
+                For the past few years, I've had a hard time finding the right place for skin care to deal with my
+                complicated skin condition, thank God I found GlowQueen to treat my skin
+              </p>
+              <cite class="testimonial__author">Tamara Jules</cite>
+            </article>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+</body>
+
+</html>
